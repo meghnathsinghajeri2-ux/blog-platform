@@ -1,0 +1,1 @@
+export const metadata={title:'Cloud Blog',description:'A cloud-based blog platform'};export default function RootLayout({children}){return <html lang="en"><body style={{fontFamily:'Arial',background:'#f3f6fb',margin:0,color:'#182235'}}>{children}</body></html>}
